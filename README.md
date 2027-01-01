@@ -146,14 +146,6 @@ Or:
 .\Jan1Problem3.exe
 ```
 
-## Known Issues & Implementation Notes
-
-1. **Dec29Problem3.c:** Contains an extra `h` in the header declaration (`#include <stdio.h>h`). Remove it before compiling.
-2. **Dec30Problem1.cpp:** Uses the Collatz sequence. The implementation assumes the sequence eventually reaches 1 and does not overflow `long long`.
-3. **Dec30Problem3.cpp:** Assumes the input array contains at least one element.
-4. **Jan1Problem2.cpp:** Assumes `n >= 1` because the implementation accesses `arr[0]`.
-5. **Jan1Problem3.cpp:** Implements the alternating front-and-back arrangement used in Codeforces 1462A - Favorite Sequence.
-
 ## Complexity Notation
 
 - `n`: Number of elements, participants, levels, or characters
