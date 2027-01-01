@@ -14,12 +14,14 @@ Code-Avalanche_Solutions/
 │   ├── Dec29Problem2.c          # Verifies whether levels 1..n are covered by two sets
 │   ├── Dec29Problem3.c          # Forms maximum balanced (1, 2, 3) teams with 1-based indices
 │   ├── Dec30Problem1.cpp        # Prints the Collatz (3n + 1) sequence starting from n
-│   ├── Dec31Problem1.<ext>      # Pending — source/problem details not yet added
-│   ├── Dec31Problem2.<ext>      # Pending — source/problem details not yet added
-│   ├── Dec31Problem3.<ext>      # Pending — source/problem details not yet added
-│   ├── Jan1Problem1.<ext>       # Pending — source/problem details not yet added
-│   ├── Jan1Problem2.<ext>       # Pending — source/problem details not yet added
-│   └── Jan1Problem3.<ext>       # Pending — source/problem details not yet added
+│   ├── Dec30Problem2.cpp        # Calculates maximum pyramid height using n cubes
+│   ├── Dec30Problem3.cpp        # Finds the longest contiguous non-decreasing subarray
+│   ├── Dec31Problem1.cpp        # Abbreviates words longer than 10 characters
+│   ├── Dec31Problem2.cpp        # Detects seven consecutive identical binary digits
+│   ├── Dec31Problem3.cpp        # Maximizes spending through repeated cashback exchanges
+│   ├── Jan1Problem1.cpp         # Checks whether a string contains all 26 English letters
+│   ├── Jan1Problem2.cpp         # Calculates minimum swaps to reposition tallest and shortest soldiers
+│   └── Jan1Problem3.cpp         # Rearranges an array by alternating elements from both ends
 └── README.md
 ```
 
