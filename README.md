@@ -1,6 +1,6 @@
 # Code-Avalanche_Solutions
 
-A collection of C and C++ solutions for competitive programming and Data Structures & Algorithms (DSA) practice, organized under `DSA_Cpp/`.
+A collection of C and C++ solutions for Code Avalanche, a 14-day DSA challenge designed to sharpen our problem-solving skills & strengthen our logical thinking, organized by SMVDU's CodeClub.
 
 The repository currently contains **15 solutions**, covering arrays, strings, mathematics, greedy algorithms, simulation, counting, and two-pointer techniques.
 
