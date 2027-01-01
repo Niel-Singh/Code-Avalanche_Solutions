@@ -1,6 +1,6 @@
 # Code-Avalanche_Solutions
 
-A collection of C and C++ solutions for Code Avalanche, a 14-day DSA challenge designed to sharpen our problem-solving skills & strengthen our logical thinking, organized by SMVDU's CodeClub.
+A collection of C and C++ solutions for **Code Avalanche**, a 14-day DSA challenge organized by **SMVDU's CodeClub** to sharpen problem-solving skills and strengthen logical thinking.
 
 The repository currently contains **15 solutions**, covering arrays, strings, mathematics, greedy algorithms, simulation, counting, and two-pointer techniques.
 
@@ -36,7 +36,7 @@ Code-Avalanche_Solutions/
 | 3 | `Dec28Problem3.c` | Performs k operations on a number: divides by 10 if the last digit is zero, otherwise subtracts 1. | Math, Simulation | Easy | O(k) / O(1) | Codeforces 977A - Wrong Subtraction |
 | 4 | `Dec29Problem1.c` | Determines whether two pairs of players can form a fair competition by comparing their minimum and maximum strengths. | Implementation, Min/Max, Conditional Logic | Easy | O(t) / O(1) | Codeforces 1535A - Fair Playoff; t = number of test cases |
 | 5 | `Dec29Problem2.c` | Checks whether two players collectively know every level of a game using a Boolean array. | Arrays, Boolean Marking, Set Operations | Easy | O(n + p + q) / O(1) | Codeforces 469A - I Wanna Be the Guy; assumes n <= 100 |
-| 6 | `Dec29Problem3.c` | Forms the maximum number of three-person teams, each containing one participant skilled in programming, mathematics, and physical education. | Greedy, Arrays, Counting | Easy | O(n) / O(n) | Codeforces 490A - Team Olympiad; contains a header typo that prevents compilation |
+| 6 | `Dec29Problem3.c` | Forms the maximum number of three-person teams, each containing one participant skilled in programming, mathematics, and physical education. | Greedy, Arrays, Counting | Easy | O(n) / O(n) | Codeforces 490A - Team Olympiad; supplied copy contains a header typo that prevents compilation |
 | 7 | `Dec30Problem1.cpp` | Generates the Collatz sequence by halving even numbers and applying 3n + 1 to odd numbers until reaching 1. | Math, Simulation | Easy | O(k) / O(1) | CSES - Weird Algorithm; k = number of generated steps; assumes the sequence reaches 1 without integer overflow |
 | 8 | `Dec30Problem2.cpp` | Calculates the maximum height of a pyramid that can be constructed using a given number of cubes. | Greedy, Math, Simulation | Easy | O(h) / O(1) | Codeforces 492A - Vanya and Cubes; h = number of completed pyramid levels |
 | 9 | `Dec30Problem3.cpp` | Finds the length of the longest contiguous non-decreasing subarray using consecutive element comparisons. | Arrays, Linear Scan | Easy | O(n) / O(n) | Codeforces 580A - Kefa and First Steps; stores the input array in a vector |
@@ -49,7 +49,7 @@ Code-Avalanche_Solutions/
 
 ## Difficulty Summary
 
-The difficulty ratings are based on the implemented algorithms and their expected competitive programming constraints.
+Difficulty ratings are estimates based on the implemented algorithms and expected competitive programming constraints, **not official Codeforces ratings**.
 
 - **Easy:** 15 / 15 (100%)
 - **Medium:** 0 / 15 (0%)
@@ -74,15 +74,9 @@ The difficulty ratings are based on the implemented algorithms and their expecte
 - **Two Pointers:** Traversing arrays from opposite ends
 - **Boolean Arrays:** Tracking visited elements and checking completeness
 
-## Build & Run
-
-All programs are standalone solutions that read input from standard input and print results to standard output.
-
 ## Development, Compilation & Online Submission
 
-This repository contains C and C++ solutions developed using **Visual Studio Code (VS Code)** and submitted through **VJudge (Virtual Judge)** using a **Codeforces account**.
-
-All **15 solutions have received Accepted (AC)** verdicts on VJudge.
+Solutions were written locally using **Visual Studio Code (VS Code)** and submitted through **VJudge (Virtual Judge)** using a **Codeforces account**. The author reports **Accepted (AC) verdicts for all 15 submissions**.
 
 ### Development Environment
 
@@ -90,11 +84,12 @@ All **15 solutions have received Accepted (AC)** verdicts on VJudge.
 | :--- | :--- |
 | Code Editor | Visual Studio Code (VS Code) |
 | Online Judge | VJudge (Virtual Judge) |
-| Problem Source | Primarily Codeforces |
-| Connected Account | Codeforces |
-| Programming Languages | GNU C and GNU C++23 |
+| Problem Source | Primarily Codeforces; one listed CSES problem |
+| Connected Account | Codeforces (`Niel_Singh`) |
+| C Submission Compiler | GNU GCC C11 5.1.0 |
+| C++ Submission Compiler | GNU G++23 14.2 (64-Bit, msys2) |
 | Total Solutions | 15 |
-| Accepted Solutions | 15 / 15 (100%) |
+| Reported Accepted Solutions | 15 / 15 (100%) |
 
 ### Online Judge Profiles
 
@@ -109,67 +104,49 @@ All **15 solutions have received Accepted (AC)** verdicts on VJudge.
 2. Read the problem statements, input/output formats, and constraints.
 3. Developed solutions locally using Visual Studio Code.
 4. Tested and debugged the implementations.
-5. Submitted the solutions through VJudge using the appropriate GNU C or GNU C++23 language option.
-6. Verified that each solution received an **Accepted (AC)** verdict.
-7. Organized the completed solutions in the `DSA_Cpp/` directory.
+5. Submitted solutions through VJudge using GNU GCC C11 5.1.0 for C and GNU G++23 14.2 (64-Bit, msys2) for C++.
+6. Checked the Accepted (AC) verdicts.
+7. Organized the source files in `DSA_Cpp/`.
 
-### Local Compilation & Execution
+### Local Compilation & Execution (Optional)
 
-The programs can also be compiled and executed locally using GCC and G++.
+All programs are standalone solutions using standard input and standard output. A local GCC/G++ installation is needed only to compile and test locally; the installed versions may differ from the VJudge submission options.
 
-#### C Solutions
-
-Compile using GCC:
+#### C Solutions (C11)
 
 ```bash
-gcc -O2 -Wall -Wextra DSA_Cpp/Dec28Problem1.c -o Dec28Problem1
-```
-
-Run:
-
-```bash
+gcc -std=c11 -O2 -Wall -Wextra DSA_Cpp/Dec28Problem1.c -o Dec28Problem1
 ./Dec28Problem1
 ```
 
 #### C++ Solutions (GNU C++23)
 
-Compile using G++ with C++23 support:
-
 ```bash
 g++ -std=gnu++23 -O2 -Wall -Wextra DSA_Cpp/Dec30Problem1.cpp -o Dec30Problem1
-```
-
-Run:
-
-```bash
 ./Dec30Problem1
 ```
 
+Replace the source and executable names to build another solution.
+
 #### Windows PowerShell
 
-On Windows, execute compiled programs using:
+After compiling, run the executable using:
 
 ```powershell
 .\Dec28Problem1.exe
-```
-
-Or:
-
-```powershell
+# Or:
 .\Dec30Problem1.exe
 ```
 
-> **Note:** Local compiler versions may differ from the versions used by VJudge. Ensure your compiler supports the selected language standard.
+> **Note:** The listed compiler versions are the reported VJudge submission selections, not a claim about locally installed compiler versions. The supplied copy of `Dec29Problem3.c` has an extra `h` after `#include <stdio.h>`; correct that typo if it is present in the repository before compiling.
 
 ### Submission Status
 
 | Status | Count |
 | :--- | :---: |
-| Accepted (AC) | 15 |
+| Accepted (AC), as reported | 15 |
 | Pending | 0 |
 | **Total** | **15** |
-
-All solutions were accepted on VJudge.
 
 ## Complexity Notation
 
@@ -184,5 +161,3 @@ All solutions were accepted on VJudge.
 - `O(n)`: Linear time or auxiliary space, depending on context.
 
 Time and space complexities describe the implementations as written, including their input storage requirements.
-
-Difficulty classifications are LeetCode-style estimates based on algorithmic complexity, not official Codeforces ratings.
