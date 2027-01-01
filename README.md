@@ -34,12 +34,12 @@ Code-Avalanche_Solutions/
 | 5 | `Dec29Problem2.c` | Verify whether levels `1..n` are covered by two sets | Boolean Array | Easy | `O(n + p + q)` / `O(n)` | Uses a `bool[101]` presence array |
 | 6 | `Dec29Problem3.c` | Form maximum balanced `(1, 2, 3)` teams with 1-based indices | Bucketing / Greedy | Easy | `O(n)` / `O(n)` | Groups indices and takes `min(c1, c2, c3)` |
 | 7 | `Dec30Problem1.cpp` | Print the Collatz (`3n + 1`) sequence starting from `n` | Simulation / Math | Easy | Sequence-dependent / `O(1)` | Uses `long long` for intermediate values |
-| 8 | `Dec31Problem1.<ext>` | Pending upload — add problem statement & approach | TBD | TBD | TBD | Update extension (`.c`/`.cpp`) once committed |
-| 9 | `Dec31Problem2.<ext>` | Pending upload — add problem statement & approach | TBD | TBD | TBD | Update extension (`.c`/`.cpp`) once committed |
-| 10 | `Dec31Problem3.<ext>` | Pending upload — add problem statement & approach | TBD | TBD | TBD | Update extension (`.c`/`.cpp`) once committed |
-| 11 | `Jan1Problem1.<ext>` | Pending upload — add problem statement & approach | TBD | TBD | TBD | Update extension (`.c`/`.cpp`) once committed |
-| 12 | `Jan1Problem2.<ext>` | Pending upload — add problem statement & approach | TBD | TBD | TBD | Update extension (`.c`/`.cpp`) once committed |
-| 13 | `Jan1Problem3.<ext>` | Pending upload — add problem statement & approach | TBD | TBD | TBD | Update extension (`.c`/`.cpp`) once committed |
+| 8 | `Dec31Problem1.<ext>` | Pending upload — add problem statement & approach | TBD | Easy | TBD | Update extension (`.c`/`.cpp`) once committed |
+| 9 | `Dec31Problem2.<ext>` | Pending upload — add problem statement & approach | TBD | Easy | TBD | Update extension (`.c`/`.cpp`) once committed |
+| 10 | `Dec31Problem3.<ext>` | Pending upload — add problem statement & approach | TBD | Easy | TBD | Update extension (`.c`/`.cpp`) once committed |
+| 11 | `Jan1Problem1.<ext>` | Pending upload — add problem statement & approach | TBD | Easy | TBD | Update extension (`.c`/`.cpp`) once committed |
+| 12 | `Jan1Problem2.<ext>` | Pending upload — add problem statement & approach | TBD | Easy | TBD | Update extension (`.c`/`.cpp`) once committed |
+| 13 | `Jan1Problem3.<ext>` | Pending upload — add problem statement & approach | TBD | Easy | TBD | Update extension (`.c`/`.cpp`) once committed |
 
 ## Difficulty Summary
 
