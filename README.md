@@ -78,61 +78,74 @@ The difficulty ratings are based on the implemented algorithms and their expecte
 
 All programs are standalone solutions that read input from standard input and print results to standard output.
 
-### Prerequisites
+## Development, Compilation & Online Submission
 
-Install a GCC-compatible compiler:
+This repository contains C and C++ solutions developed using **Visual Studio Code (VS Code)** and submitted through **VJudge (Virtual Judge)** using a **Codeforces account**.
 
-- **GCC:** For C programs
-- **G++:** For C++ programs
+All **15 solutions have received Accepted (AC)** verdicts on VJudge.
 
-Recommended compiler flags:
+### Development Environment
 
-- `-O2`: Enable optimization
-- `-Wall`: Enable common compiler warnings
-- `-Wextra`: Enable additional warnings
-- `-std=c11`: Use the C11 standard
-- `-std=c++17`: Use the C++17 standard
+| Component | Details |
+| :--- | :--- |
+| Code Editor | Visual Studio Code (VS Code) |
+| Online Judge | VJudge (Virtual Judge) |
+| Problem Source | Primarily Codeforces |
+| Connected Account | Codeforces |
+| Programming Languages | GNU C and GNU C++23 |
+| Total Solutions | 15 |
+| Accepted Solutions | 15 / 15 (100%) |
 
-### C Solutions
+### Online Judge Profiles
 
-Compile a C program using GCC:
+| Platform | Username | Profile |
+| :--- | :--- | :--- |
+| VJudge | `Niel_Singh` | [View VJudge Profile](https://vjudge.net/user/Niel_Singh) |
+| Codeforces | `Niel_Singh` | [View Codeforces Profile](https://codeforces.com/profile/Niel_Singh) |
+
+### Development Workflow
+
+1. Selected competitive programming problems on VJudge.
+2. Read the problem statements, input/output formats, and constraints.
+3. Developed solutions locally using Visual Studio Code.
+4. Tested and debugged the implementations.
+5. Submitted the solutions through VJudge using the appropriate GNU C or GNU C++23 language option.
+6. Verified that each solution received an **Accepted (AC)** verdict.
+7. Organized the completed solutions in the `DSA_Cpp/` directory.
+
+### Local Compilation & Execution
+
+The programs can also be compiled and executed locally using GCC and G++.
+
+#### C Solutions
+
+Compile using GCC:
 
 ```bash
-gcc -std=c11 -O2 -Wall -Wextra DSA_Cpp/Dec28Problem1.c -o Dec28Problem1
+gcc -O2 -Wall -Wextra DSA_Cpp/Dec28Problem1.c -o Dec28Problem1
 ```
 
-Run the executable:
+Run:
 
 ```bash
 ./Dec28Problem1
 ```
 
-### C++ Solutions
+#### C++ Solutions (GNU C++23)
 
-Compile a C++ program using G++:
+Compile using G++ with C++23 support:
 
 ```bash
-g++ -std=c++17 -O2 -Wall -Wextra DSA_Cpp/Dec30Problem1.cpp -o Dec30Problem1
+g++ -std=gnu++23 -O2 -Wall -Wextra DSA_Cpp/Dec30Problem1.cpp -o Dec30Problem1
 ```
 
-Run the executable:
+Run:
 
 ```bash
 ./Dec30Problem1
 ```
 
-### Compiling Other Solutions
-
-Replace the source filename and executable name with the desired problem.
-
-For example:
-
-```bash
-g++ -std=c++17 -O2 -Wall -Wextra DSA_Cpp/Jan1Problem3.cpp -o Jan1Problem3
-./Jan1Problem3
-```
-
-### Windows PowerShell
+#### Windows PowerShell
 
 On Windows, execute compiled programs using:
 
@@ -143,19 +156,33 @@ On Windows, execute compiled programs using:
 Or:
 
 ```powershell
-.\Jan1Problem3.exe
+.\Dec30Problem1.exe
 ```
+
+> **Note:** Local compiler versions may differ from the versions used by VJudge. Ensure your compiler supports the selected language standard.
+
+### Submission Status
+
+| Status | Count |
+| :--- | :---: |
+| Accepted (AC) | 15 |
+| Pending | 0 |
+| **Total** | **15** |
+
+All solutions were accepted on VJudge.
 
 ## Complexity Notation
 
-- `n`: Number of elements, participants, levels, or characters
-- `k`: Number of operations or sequence steps
-- `t`: Number of test cases
-- `h`: Number of completed pyramid levels
-- `p`, `q`: Number of levels known by each player
-- `s`: Initial amount of money
-- `L`: Total number of characters across input words
-- `O(1)`: Constant auxiliary space
-- `O(n)`: Linear time or auxiliary space, depending on context
+- `n`: Number of elements, participants, levels, or characters.
+- `k`: Number of operations or sequence steps.
+- `t`: Number of test cases.
+- `h`: Number of completed pyramid levels.
+- `p`, `q`: Number of levels known by each player.
+- `s`: Initial amount of money.
+- `L`: Total number of characters across input words.
+- `O(1)`: Constant auxiliary space.
+- `O(n)`: Linear time or auxiliary space, depending on context.
 
-Complexities describe the implementations as written, including their input storage requirements.
+Time and space complexities describe the implementations as written, including their input storage requirements.
+
+Difficulty classifications are LeetCode-style estimates based on algorithmic complexity, not official Codeforces ratings.
